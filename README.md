@@ -11,3 +11,4 @@ This implementation of the matrix.h library contains:
 - determinant (calculation of determinant)
 - calc_complements (calculation of matrix of algebraic complements)
 - inverse_matrix (finding inverse of the matrix)
+- tests
